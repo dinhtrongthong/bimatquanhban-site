@@ -1,0 +1,104 @@
+{
+ "phien_ban": 1,
+ "mon": [
+  {
+   "so": 69,
+   "ten": "Máy xay thịt đa năng",
+   "link": "https://s.shopee.vn/115alp7D5D",
+   "anh": "anh/69.jpg",
+   "sao": 4.9,
+   "da_ban": 20000,
+   "mall": true
+  },
+  {
+   "so": 67,
+   "ten": "Máy làm sữa hạt đa năng",
+   "link": "https://s.shopee.vn/4fyd9GVyyz",
+   "anh": "anh/67.jpg",
+   "sao": 4.8,
+   "da_ban": 10000,
+   "mall": false
+  },
+  {
+   "so": 63,
+   "ten": "Máy hút chân không hàn túi",
+   "link": "https://s.shopee.vn/1LiBB8ifk1",
+   "anh": "anh/63.jpg",
+   "sao": 4.9,
+   "da_ban": 9000,
+   "mall": true
+  },
+  {
+   "so": 59,
+   "ten": "Bàn ủi hơi nước cầm tay",
+   "link": "https://s.shopee.vn/1CnagnkRd",
+   "anh": "anh/59.jpg",
+   "sao": 4.9,
+   "da_ban": 40000,
+   "mall": true
+  },
+  {
+   "so": 56,
+   "ten": "Nồi lẩu 1,8 lít kèm khay hấp",
+   "link": "https://s.shopee.vn/gSUNulD5p",
+   "anh": "anh/56.jpg",
+   "sao": 4.9,
+   "da_ban": 10000,
+   "mall": true
+  },
+  {
+   "so": 49,
+   "ten": "Máy cạo râu lưỡi thẳng",
+   "link": "https://s.shopee.vn/20xryMg8OD",
+   "anh": "anh/49.jpg",
+   "sao": 4.8,
+   "da_ban": 10000,
+   "mall": true
+  },
+  {
+   "so": 48,
+   "ten": "Đệm sưởi điện",
+   "link": "https://s.shopee.vn/2gDYladb2P",
+   "anh": null,
+   "sao": 4.9,
+   "da_ban": 4000,
+   "mall": true
+  },
+  {
+   "so": 43,
+   "ten": "Máy phun sương tạo ẩm 5 lít",
+   "link": "https://s.shopee.vn/AAJZhNB2oX",
+   "anh": "anh/43.jpg",
+   "sao": 4.7,
+   "da_ban": 2000,
+   "mall": true
+  },
+  {
+   "so": 36,
+   "ten": "Camera wifi quay quét 360°",
+   "link": "https://s.shopee.vn/7KzOKALpZl",
+   "anh": null,
+   "sao": 4.9,
+   "da_ban": 10000,
+   "mall": false
+  },
+  {
+   "so": 33,
+   "ten": "Cốc giữ nhiệt lót gốm",
+   "link": "https://s.shopee.vn/7Afy7rMSug",
+   "anh": null,
+   "sao": 4.9,
+   "da_ban": 40000,
+   "mall": true
+  },
+  {
+   "so": 26,
+   "ten": "Ấm siêu tốc 2 lớp, 1,8 lít",
+   "link": "https://s.shopee.vn/6AnQw1QGwO",
+   "anh": null,
+   "sao": 4.9,
+   "da_ban": 10000,
+   "mall": true
+  }
+ ]
+}
