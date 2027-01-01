@@ -2,6 +2,15 @@
  "phien_ban": 1,
  "mon": [
   {
+   "so": 75,
+   "ten": "Thanh ma-giê bình nóng lạnh",
+   "link": "https://s.shopee.vn/1LiYqqsq2e",
+   "anh": "anh/75.jpg",
+   "sao": 4.8,
+   "da_ban": 4000,
+   "mall": false
+  },
+  {
    "so": 73,
    "ten": "Máy đánh trứng cầm tay 5 tốc độ",
    "link": "https://s.shopee.vn/40iwM2YWKn",
